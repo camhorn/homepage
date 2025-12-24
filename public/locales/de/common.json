@@ -45,9 +45,9 @@
         "free": "Frei",
         "used": "In Benutzung",
         "load": "Last",
-        "temp": "TEMP",
+        "temp": "Temp",
         "max": "Max",
-        "uptime": "BETRIEBSZEIT"
+        "uptime": "Betriebszeit"
     },
     "unifi": {
         "users": "Benutzer",
@@ -602,7 +602,7 @@
     "pangolin": {
         "orgs": "Orgs",
         "sites": "Sites",
-        "resources": "Resources",
+        "resources": "Ressourcen",
         "targets": "Targets",
         "traffic": "Traffic",
         "in": "In",
